@@ -1,4 +1,4 @@
-# Projet Gestion des Absences (EduNotify)
+# EduNotify-Pro: Gestion des Absences
 
 Ce projet est une application PHP de gestion des absences permettant d'importer des listes d'élèves via CSV et d'envoyer des notifications aux parents par Email (via Gmail SMTP) et WhatsApp (via Twilio).
 
