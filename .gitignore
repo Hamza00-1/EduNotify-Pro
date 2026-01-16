@@ -1,0 +1,16 @@
+# Dependencies
+/vendor/
+composer.lock
+
+# Configuration files (containing sensitive info)
+/config/database.php
+/config/notification_config.php
+
+# Uploads
+/admin/uploads/
+/uploads/
+*.csv
+
+# OS files
+.DS_Store
+Thumbs.db
